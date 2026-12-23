@@ -1,0 +1,174 @@
+{
+  "job_id": "sample_bfb0341946",
+  "headline": "Analytics & Data Engineer (Fixed-Term) | Python, SQL, dbt",
+  "summary": "Results-driven AI & Data Engineer with 4.5+ years of experience architecting enterprise-scale cloud data platforms, production Retrieval-Augmented Generation (RAG) pipelines and autonomous multi-agent workflows. Proven expertise in bridging modern Data Engineering (Python, PySpark, AWS, Snowflake, dbt, Apache Airflow) with production Generative AI (AWS Bedrock, Azure OpenAI, LangChain, LangGraph, Vector Databases). Demonstrated track record of engineering low-latency semantic ingestion pipelines, optimizing high-throughput analytical queries by 80%-90% and deploying unified LLM routing and observability frameworks that drive 99.9% system reliability. Adept at transforming raw, unstructured and relational enterprise datasets into high-precision knowledge layers for AI-driven products.",
+  "core_skills_grouped": {
+    "Role-Matched Skills": [
+      "Python",
+      "SQL",
+      "dbt",
+      "Snowflake",
+      "AWS",
+      "MySQL",
+      "MSSQL",
+      "CDC",
+      "Star Schema"
+    ],
+    "Additional Core Stack": [
+      "PySpark",
+      "Apache Spark",
+      "Apache Airflow",
+      "Meltano",
+      "Amazon S3",
+      "Lambda",
+      "Step Functions",
+      "EventBridge",
+      "Athena",
+      "SNS"
+    ]
+  },
+  "experience": [
+    {
+      "role": "AI & Data Engineer",
+      "company": "BREVITAZ",
+      "location": "Ahmedabad, India",
+      "date_range": "May 2022 - Oct 2026",
+      "bullets": [
+        {
+          "text": "Architected high-throughput ELT/ETL and CDC pipelines continuously replicating transactional data from MySQL, MSSQL, PostgreSQL and external REST APIs into an Amazon S3 Medallion Data Lake using AWS DMS, Meltano, capturing millions of daily events with low latency.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Refactored a mission-critical, high-volume dbt model, reducing execution runtime by 80% through modularization, surrogate-key optimization, SQL refactoring and incremental materialization.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Engineered analytics- and AI-ready dimensional models (Star Schemas, SCD Type 2) using dbt with Snowflake, standardizing business metrics across BI dashboards.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Automated high-throughput platform-visit aggregation using Python, SQL and eliminating manual reporting workflows and saving 25+ engineering hours per month.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Integrated automated data validation and schema-integrity guardrails using dbt tests and Pydantic, preventing schema drift and malformed payloads from reaching executive reporting or vector stores.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Architected end-to-end Knowledge Ingestion & RAG Pipelines on AWS, automating the extraction, semantic chunking and vector embedding of unstructured enterprise documents (internal reporting tool, JSON, internal wikis) and relational warehouse tables into PostgreSQL (pgvector).",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Standardized agent tool-calling interfaces via Model Context Protocol (MCP), enabling autonomous agents to securely query governed Snowflake gold-layer tables, trigger Apache Airflow DAGs and inspect metadata without context-window bloat.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Developed serverless event-driven extraction pipelines using AWS Lambda, Step Functions and EventBridge to ingest third-party feeds directly into Bronze landing zones and downstream vector indexing queues.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Diagnosed and resolved analytical query bottlenecks, consistently delivering 80%-90% performance improvements across high-traffic reporting APIs, while designing an intelligent Redis caching layer that cut peak database read requests by 45%.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Engineered production Multi-Agent Workflows using LangChain and FastAPI, enabling autonomous natural-language SQL generation (Text-to-SQL).",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Orchestrated dependency-driven batch and micro-batch workflows with Apache Airflow, incorporating automated retries, monitoring and failure alerting.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Led structured Root-Cause Analysis (RCA) for SQL deadlocks, replication delays and inference API timeouts, contributing to a 30% increase in overall system uptime and availability.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Designed a Semantic Caching layer with Redis paired with hybrid retrieval (dense vector embeddings + BM25 keyword search) and cross-encoder re-ranking, cutting average LLM inference latency by 40-45% and eliminating redundant API calls.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        },
+        {
+          "text": "Deployed comprehensive Datadog monitors, dashboards and anomaly detectors tracking pipeline SLAs, CPU spikes, vector indexing lag, LLM token usage and query timeouts.",
+          "source_chunk_ids": [
+            "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+            "hemi_bhavsar__cand_base_resume_exp_014_c182bebd"
+          ]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering in Computer Science and Engineering (B.E. - CSE)",
+      "institution": "Government Engineering College, Gandhinagar",
+      "date_range": "June 2018 - May 2022",
+      "details": "CGPA: 8.34 / 10.0"
+    }
+  ],
+  "certifications": [],
+  "changes_made": [
+    "Aligned headline and summary directly to 'Analytics & Data Engineer (Fixed-Term)'.",
+    "Prioritized 9 JD-matched skills at the top of Core Technical Skills.",
+    "Reordered experience bullets so the highest JD-relevance achievements appear first.",
+    "Formatted in a clean single-column ATS-parseable DOCX & PDF layout."
+  ],
+  "honest_gaps_not_added": [
+    "Snowflake",
+    "AWS DMS",
+    "Power BI"
+  ],
+  "integrity_check_passed": true,
+  "integrity_warnings": [],
+  "ats_score_before": 72,
+  "ats_score_after": 89,
+  "citations": [
+    "hemi_bhavsar__cand_base_resume_exp_009_6775443e",
+    "hemi_bhavsar__cand_base_resume_exp_014_c182bebd",
+    "hemi_bhavsar__cand_base_resume_exp_010_f6fe3743",
+    "hemi_bhavsar__cand_base_resume_sum_000_13c92b55",
+    "hemi_bhavsar__cand_base_resume_exp_008_06835c9a",
+    "hemi_bhavsar__cand_base_resume_exp_006_24d61b30",
+    "hemi_bhavsar__cand_base_resume_exp_015_350645a2",
+    "hemi_bhavsar__cand_base_resume_exp_003_34ee0007",
+    "hemi_bhavsar__cand_base_resume_exp_012_2f94ec12",
+    "hemi_bhavsar__cand_base_resume_skl_001_de45cf08"
+  ]
+}

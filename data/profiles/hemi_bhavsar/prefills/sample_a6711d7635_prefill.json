@@ -1,0 +1,178 @@
+{
+  "job_id": "sample_a6711d7635",
+  "profile_name": "Contract LLM & Data Platform Engineer",
+  "company_name": "Clydebank FinOps Ltd",
+  "portal_category": "Ashby",
+  "apply_portal": "Ashby (Sample)",
+  "apply_url": "https://jobs.ashbyhq.com/clydebank-sample/4004",
+  "resume_pdf_path": "C:\\AI-Projects\\jobhunt-ai\\data\\profiles\\hemi_bhavsar\\tailored_resumes\\Hemi_Bhavsar_Clydebank_Finops_Ltd.pdf",
+  "resume_docx_path": "",
+  "cover_letter": "Dear Hiring Team at Clydebank FinOps Ltd,\n\nI am excited to apply for the Contract LLM & Data Platform Engineer role (Contract). With 4.5 years of hands-on experience spanning Python, SQL, AWS, AWS Bedrock, RAG, MCP, LiteLLM, Docker, Datadog, I focus on delivering reliable, production-ready data and AI systems that directly support business outcomes.\n\nPlease find my tailored CV attached. I would welcome the chance to discuss how my background fits your team's goals.\n\nKind regards,\nHemi Bhavsar",
+  "fields": [
+    {
+      "field_key": "first_name",
+      "label": "First Name",
+      "value": "Hemi",
+      "field_type": "text",
+      "required": true,
+      "status": "prefilled",
+      "source": "profile",
+      "citation_ids": [],
+      "options": [],
+      "warning": ""
+    },
+    {
+      "field_key": "last_name",
+      "label": "Last Name",
+      "value": "Bhavsar",
+      "field_type": "text",
+      "required": true,
+      "status": "prefilled",
+      "source": "profile",
+      "citation_ids": [],
+      "options": [],
+      "warning": ""
+    },
+    {
+      "field_key": "email",
+      "label": "Email Address",
+      "value": "hmbhavsar11@gmail.com",
+      "field_type": "email",
+      "required": true,
+      "status": "prefilled",
+      "source": "profile",
+      "citation_ids": [],
+      "options": [],
+      "warning": ""
+    },
+    {
+      "field_key": "phone",
+      "label": "Phone Number",
+      "value": "+44 7721178101",
+      "field_type": "tel",
+      "required": true,
+      "status": "prefilled",
+      "source": "profile",
+      "citation_ids": [],
+      "options": [],
+      "warning": ""
+    },
+    {
+      "field_key": "location",
+      "label": "Current Location",
+      "value": "Norwich, UK",
+      "field_type": "text",
+      "required": false,
+      "status": "prefilled",
+      "source": "profile",
+      "citation_ids": [],
+      "options": [],
+      "warning": ""
+    },
+    {
+      "field_key": "linkedin_url",
+      "label": "LinkedIn Profile URL",
+      "value": "https://linkedin.com/in/hemi-bhavsar-4b5a4520a",
+      "field_type": "url",
+      "required": false,
+      "status": "prefilled",
+      "source": "profile",
+      "citation_ids": [],
+      "options": [],
+      "warning": ""
+    },
+    {
+      "field_key": "github_portfolio",
+      "label": "GitHub / Portfolio URL",
+      "value": "",
+      "field_type": "url",
+      "required": false,
+      "status": "drafted",
+      "source": "profile",
+      "citation_ids": [],
+      "options": [],
+      "warning": ""
+    },
+    {
+      "field_key": "resume_attachment",
+      "label": "Tailored Resume (Agent 3 PDF)",
+      "value": "C:\\AI-Projects\\jobhunt-ai\\data\\profiles\\hemi_bhavsar\\tailored_resumes\\Hemi_Bhavsar_Clydebank_Finops_Ltd.pdf",
+      "field_type": "file",
+      "required": true,
+      "status": "prefilled",
+      "source": "resume",
+      "citation_ids": [],
+      "options": [],
+      "warning": ""
+    },
+    {
+      "field_key": "right_to_work_uk",
+      "label": "Do you have the right to work in the UK?",
+      "value": "Yes",
+      "field_type": "select",
+      "required": true,
+      "status": "prefilled",
+      "source": "profile",
+      "citation_ids": [],
+      "options": [
+        "Yes",
+        "No",
+        "Require Sponsorship"
+      ],
+      "warning": ""
+    },
+    {
+      "field_key": "visa_sponsorship",
+      "label": "Will you now or in future require visa sponsorship?",
+      "value": "No",
+      "field_type": "select",
+      "required": true,
+      "status": "prefilled",
+      "source": "profile",
+      "citation_ids": [],
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "warning": ""
+    },
+    {
+      "field_key": "notice_period",
+      "label": "Notice Period / Earliest Start Date",
+      "value": "Immediate joiner",
+      "field_type": "text",
+      "required": false,
+      "status": "prefilled",
+      "source": "profile",
+      "citation_ids": [],
+      "options": [],
+      "warning": ""
+    },
+    {
+      "field_key": "salary_expectation",
+      "label": "Salary / Day Rate Expectation",
+      "value": "",
+      "field_type": "text",
+      "required": false,
+      "status": "needs_user_input",
+      "source": "empty",
+      "citation_ids": [],
+      "options": [],
+      "warning": ""
+    }
+  ],
+  "warnings": [
+    "Sample demo URL \u2014 Playwright live inspection skipped (prefill preview ready in UI)."
+  ],
+  "needs_user_input_count": 0,
+  "screenshot_path": "",
+  "prepared_at": "2026-12-23T16:59:50+00:00",
+  "approved_by_user": false,
+  "approved_at": "",
+  "qa_citation_ids": [
+    "cand_base_resume_exp_013_ec37c895",
+    "cand_base_resume_exp_006_24d61b30",
+    "cand_base_resume_exp_014_c182bebd",
+    "cand_base_resume_sum_000_13c92b55"
+  ]
+}

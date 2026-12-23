@@ -1,0 +1,65 @@
+﻿job_id,dedup_key,source,discovered_at,last_updated_at,status,profile_name,company_name,company_details,location,work_mode,job_type,employment_schedule,contract_duration,raw_job_type,salary_min,salary_max,currency,posted_at,job_description,apply_portal,portal_category,apply_url,source_url,match_score,match_reason,matched_skills,gap_report_md_path,gap_report_docx_path,missing_skills,removable_items,ats_score_before,tailored_resume_docx_path,tailored_resume_pdf_path,ats_score_after,integrity_check_passed,prefill_json_path,prefill_screenshot_path,needs_user_input_count,prefill_ready_at,approved_by_user,approved_at,application_mode,applied_flag,applied_at,confirmation_ref,error_or_notes
+sample_3c3a8efec8,northstar analytics uk|senior ai data engineer genai rag|london,sample,2026-12-22T15:10:07+00:00,2026-12-22T15:10:10+00:00,awaiting_approval,Senior AI & Data Engineer (GenAI / RAG),Northstar Analytics UK,"London-based enterprise AI & cloud analytics consultancy (250+ employees, FinTech & HealthTech clients).","London, UK (Hybrid)",Hybrid,Permanent,Full-Time,,permanent full_time,70000,90000,GBP,2026-12-22T13:10:07+00:00,"About the Company
+Northstar Analytics builds production Generative AI platforms for regulated UK enterprises.
+
+Responsibilities
+- Design and maintain end-to-end RAG pipelines, hybrid retrieval (vector + BM25), and cross-encoder re-ranking.
+- Build multi-agent workflows with LangGraph, LangChain, and FastAPI.
+- Integrate governed warehouse layers using Snowflake, dbt, Apache Airflow, and AWS Bedrock.
+- Implement LLM routing, observability (Datadog/CloudWatch), and automated data quality tests.
+
+Requirements
+- 4+ years experience in Python, SQL, AWS (S3, Lambda, Step Functions), and modern ELT.
+- Hands-on production experience with pgvector or ChromaDB, Redis caching, and Docker CI/CD.
+- Strong dimensional modeling (Star Schema, SCD Type 2).
+
+Nice to Have
+- Experience with Terraform, Kubernetes, and Model Context Protocol (MCP).
+- Evaluation frameworks such as Ragas or LangSmith.",Greenhouse (Sample),Greenhouse,https://boards.greenhouse.io/northstar-sample/jobs/1001,https://boards.greenhouse.io/northstar-sample/jobs/1001,98,"Matches 25 resume skills (Python, SQL, dbt, AWS, Lambda, Step Functions) and target role alignment.",Python | SQL | dbt | AWS | Lambda | Step Functions | CloudWatch | AWS Bedrock | LangChain | LangGraph | RAG | Model Context Protocol | MCP | ChromaDB | pgvector | Redis | FastAPI | Docker | CI/CD | Datadog | ELT | Dimensional Modeling | Star Schema | SCD Type 2 | Generative AI,C:\AI-Projects\jobhunt-ai\data\gap_reports\sample_3c3a8efec8_northstar_analytics__senior_ai_data_engineer__gap.md,C:\AI-Projects\jobhunt-ai\data\gap_reports\sample_3c3a8efec8_northstar_analytics__senior_ai_data_engineer__gap.docx,Snowflake | Apache Airflow | Kubernetes | Terraform,De-emphasize 'PySpark' (not requested in this JD) | De-emphasize 'Apache Spark' (not requested in this JD) | De-emphasize 'Meltano' (not requested in this JD) | De-emphasize 'Amazon S3' (not requested in this JD) | De-emphasize 'EventBridge' (not requested in this JD) | De-emphasize 'Athena' (not requested in this JD) | De-emphasize 'SNS' (not requested in this JD) | De-emphasize 'Azure OpenAI' (not requested in this JD),83,C:\AI-Projects\jobhunt-ai\data\tailored_resumes\sample_3c3a8efec8_northstar_analytic_senior_ai_data_enginee_resume.docx,C:\AI-Projects\jobhunt-ai\data\tailored_resumes\sample_3c3a8efec8_northstar_analytic_senior_ai_data_enginee_resume.pdf,85,YES,C:\AI-Projects\jobhunt-ai\data\prefills\sample_3c3a8efec8_prefill.json,,0,2026-12-22T15:10:10+00:00,NO,,,NO,,,
+sample_50984d0eb0,broadland digital health|data engineer snowflake dbt airflow|norwich,sample,2026-12-22T15:10:07+00:00,2026-12-22T15:10:10+00:00,awaiting_approval,"Data Engineer (Snowflake, dbt, Airflow)",Broadland Digital Health,Norwich & Cambridge digital health platform supporting NHS data pipelines.,"Norwich, UK (Hybrid / Remote UK)",Remote,Permanent,Full-Time,,permanent full_time,55000,72000,GBP,2026-12-22T10:10:07+00:00,"Responsibilities
+- Build scalable Medallion Architecture pipelines on AWS S3 and Snowflake.
+- Develop modular dbt Core/Cloud models with comprehensive dbt tests and SCD Type 2 tables.
+- Orchestrate batch and CDC pipelines using Apache Airflow and AWS DMS.
+- Optimize analytical SQL queries and support BI & AI reporting teams.
+
+Requirements
+- Strong Python, SQL (PostgreSQL/Snowflake), Apache Spark (PySpark), and Airflow.
+- Experience with AWS EventBridge, Lambda, and CI/CD.
+
+Nice to Have
+- Experience with Kafka streaming or Databricks Unity Catalog.",Lever (Sample),Lever,https://jobs.lever.co/broadland-sample/2002,https://jobs.lever.co/broadland-sample/2002,98,"Matches 13 resume skills (Python, SQL, PySpark, Apache Spark, dbt, AWS) and target role alignment.",Python | SQL | PySpark | Apache Spark | dbt | AWS | Lambda | EventBridge | PostgreSQL | CI/CD | CDC | Medallion Architecture | SCD Type 2,C:\AI-Projects\jobhunt-ai\data\gap_reports\sample_50984d0eb0_broadland_digital_he_data_engineer_snowflake__gap.md,C:\AI-Projects\jobhunt-ai\data\gap_reports\sample_50984d0eb0_broadland_digital_he_data_engineer_snowflake__gap.docx,Snowflake | Apache Airflow | AWS DMS | Kafka | Databricks,De-emphasize 'Meltano' (not requested in this JD) | De-emphasize 'Amazon S3' (not requested in this JD) | De-emphasize 'Step Functions' (not requested in this JD) | De-emphasize 'Athena' (not requested in this JD) | De-emphasize 'SNS' (not requested in this JD) | De-emphasize 'CloudWatch' (not requested in this JD) | De-emphasize 'AWS Bedrock' (not requested in this JD) | De-emphasize 'Azure OpenAI' (not requested in this JD),71,C:\AI-Projects\jobhunt-ai\data\tailored_resumes\sample_50984d0eb0_broadland_digital__data_engineer_snowflak_resume.docx,C:\AI-Projects\jobhunt-ai\data\tailored_resumes\sample_50984d0eb0_broadland_digital__data_engineer_snowflak_resume.pdf,77,YES,C:\AI-Projects\jobhunt-ai\data\prefills\sample_50984d0eb0_prefill.json,,0,2026-12-22T15:10:10+00:00,NO,,,NO,,,
+sample_ff7b1b7777,thames legaltech labs|applied ai engineer part time|remote,sample,2026-12-22T15:10:07+00:00,2026-12-22T15:10:10+00:00,awaiting_approval,Applied AI Engineer — Part-Time,Thames LegalTech Labs,Boutique UK legal AI startup building document intelligence and contract Q&A assistants.,"Remote, UK",Remote,Part-Time,Part-Time,,part_time permanent,38000,48000,GBP,2026-12-22T12:10:07+00:00,"About the Role
+Flexible 24 hours/week part-time Applied AI Engineer role (pro-rata salary).
+
+Responsibilities
+- Improve semantic chunking, retrieval recall, and guardrails for legal RAG assistants.
+- Build FastAPI + Pydantic microservices connecting Azure OpenAI and self-hosted Ollama models.
+- Reduce LLM inference latency using Redis semantic caching and LiteLLM fallbacks.
+
+Requirements
+- Proven Python, FastAPI, AsyncIO, RAG, and vector databases (pgvector/ChromaDB).
+- Prompt engineering and hallucination-reduction techniques.
+
+Nice to Have
+- Legal NLP datasets or OpenTelemetry tracing.",Direct Email (Sample),Direct Email,mailto:careers@thameslegaltech-sample.co.uk?subject=Applied%20AI%20Engineer%20Part-Time,mailto:careers@thameslegaltech-sample.co.uk,98,"Matches 15 resume skills (Python, Azure OpenAI, OpenAI, RAG, LiteLLM, Ollama) and target role alignment.",Python | Azure OpenAI | OpenAI | RAG | LiteLLM | Ollama | ChromaDB | pgvector | Redis | FastAPI | AsyncIO | Pydantic | Azure | Prompt Engineering | Guardrails,C:\AI-Projects\jobhunt-ai\data\gap_reports\sample_ff7b1b7777_thames_legaltech_lab_applied_ai_engineer_part_gap.md,C:\AI-Projects\jobhunt-ai\data\gap_reports\sample_ff7b1b7777_thames_legaltech_lab_applied_ai_engineer_part_gap.docx,,De-emphasize 'SQL' (not requested in this JD) | De-emphasize 'PySpark' (not requested in this JD) | De-emphasize 'Apache Spark' (not requested in this JD) | De-emphasize 'dbt' (not requested in this JD) | De-emphasize 'Meltano' (not requested in this JD) | De-emphasize 'AWS' (not requested in this JD) | De-emphasize 'Amazon S3' (not requested in this JD) | De-emphasize 'Lambda' (not requested in this JD),95,C:\AI-Projects\jobhunt-ai\data\tailored_resumes\sample_ff7b1b7777_thames_legaltech_l_applied_ai_engineer_pa_resume.docx,C:\AI-Projects\jobhunt-ai\data\tailored_resumes\sample_ff7b1b7777_thames_legaltech_l_applied_ai_engineer_pa_resume.pdf,97,YES,C:\AI-Projects\jobhunt-ai\data\prefills\sample_ff7b1b7777_prefill.json,,0,2026-12-22T15:10:10+00:00,NO,,,NO,,,
+sample_bfb0341946,pennine retail group|analytics data engineer fixed term|manchester,sample,2026-12-22T15:10:07+00:00,2026-12-22T15:10:10+00:00,awaiting_approval,Analytics & Data Engineer (Fixed-Term),Pennine Retail Group,Manchester omnichannel retail enterprise migrating legacy reporting to cloud ELT.,"Manchester, UK (Hybrid)",Hybrid,Fixed-Term,Full-Time,12 months,fixed-term 12 months,50000,62000,GBP,2026-12-22T07:10:07+00:00,"Responsibilities
+- 12-month fixed-term contract modernizing MySQL/MSSQL CDC replication into S3.
+- Refactor high-volume dbt models using incremental materialization and surrogate keys.
+- Deliver Star Schema dimensional models and automated data quality tests.
+
+Requirements
+- Python, SQL, dbt, Snowflake, AWS DMS, and Airflow.
+
+Nice to Have
+- Power BI semantic models and Great Expectations.",Reed.co.uk (Sample),External / Login Required,https://www.reed.co.uk/jobs/pennine-analytics-sample/5005,https://www.reed.co.uk/jobs/pennine-analytics-sample/5005,75,"Matches 8 resume skills (Python, SQL, dbt, AWS, MySQL, MSSQL) and target role alignment.",Python | SQL | dbt | AWS | MySQL | MSSQL | CDC | Star Schema,C:\AI-Projects\jobhunt-ai\data\gap_reports\sample_bfb0341946_pennine_retail_group_analytics_data_engineer__gap.md,C:\AI-Projects\jobhunt-ai\data\gap_reports\sample_bfb0341946_pennine_retail_group_analytics_data_engineer__gap.docx,Snowflake | AWS DMS | Power BI,De-emphasize 'PySpark' (not requested in this JD) | De-emphasize 'Apache Spark' (not requested in this JD) | De-emphasize 'Meltano' (not requested in this JD) | De-emphasize 'Amazon S3' (not requested in this JD) | De-emphasize 'Lambda' (not requested in this JD) | De-emphasize 'Step Functions' (not requested in this JD) | De-emphasize 'EventBridge' (not requested in this JD) | De-emphasize 'Athena' (not requested in this JD),72,C:\AI-Projects\jobhunt-ai\data\tailored_resumes\sample_bfb0341946_pennine_retail_gro_analytics_data_enginee_resume.docx,C:\AI-Projects\jobhunt-ai\data\tailored_resumes\sample_bfb0341946_pennine_retail_gro_analytics_data_enginee_resume.pdf,73,YES,C:\AI-Projects\jobhunt-ai\data\prefills\sample_bfb0341946_prefill.json,,0,2026-12-22T15:10:10+00:00,NO,,,NO,,,
+sample_a6711d7635,clydebank finops ltd|contract llm data platform engineer|edinburgh,sample,2026-12-22T15:10:07+00:00,2026-12-22T15:10:10+00:00,awaiting_approval,Contract LLM & Data Platform Engineer,Clydebank FinOps Ltd,Edinburgh financial services technology firm modernizing internal AI copilots.,"Edinburgh, UK (Remote)",Remote,Contract,Full-Time,6 months,contract 6 months,550,675,GBP/day,2026-12-22T09:10:07+00:00,"Responsibilities
+- 6-month Outside IR35 contract delivering Text-to-SQL multi-agent tooling over Snowflake.
+- Implement MCP servers for secure metadata inspection and Airflow DAG triggers.
+- Build monitoring dashboards in Datadog tracking token cost, vector lag, and API latency.
+
+Requirements
+- AWS Bedrock, LiteLLM, Python, SQL, Snowflake, Apache Airflow, and Docker.
+- Demonstrable RAG optimization and Root-Cause Analysis experience.
+
+Nice to Have
+- Terraform IaC and AWS CDK.",Ashby (Sample),Ashby,https://jobs.ashbyhq.com/clydebank-sample/4004,https://jobs.ashbyhq.com/clydebank-sample/4004,74,"Matches 9 resume skills (Python, SQL, AWS, AWS Bedrock, RAG, MCP) and target role alignment.",Python | SQL | AWS | AWS Bedrock | RAG | MCP | LiteLLM | Docker | Datadog,C:\AI-Projects\jobhunt-ai\data\gap_reports\sample_a6711d7635_clydebank_finops_ltd_contract_llm_data_platfo_gap.md,C:\AI-Projects\jobhunt-ai\data\gap_reports\sample_a6711d7635_clydebank_finops_ltd_contract_llm_data_platfo_gap.docx,Snowflake | Apache Airflow | Terraform,De-emphasize 'PySpark' (not requested in this JD) | De-emphasize 'Apache Spark' (not requested in this JD) | De-emphasize 'dbt' (not requested in this JD) | De-emphasize 'Meltano' (not requested in this JD) | De-emphasize 'Amazon S3' (not requested in this JD) | De-emphasize 'Lambda' (not requested in this JD) | De-emphasize 'Step Functions' (not requested in this JD) | De-emphasize 'EventBridge' (not requested in this JD),74,C:\AI-Projects\jobhunt-ai\data\tailored_resumes\sample_a6711d7635_clydebank_finops_l_contract_llm_data_plat_resume.docx,C:\AI-Projects\jobhunt-ai\data\tailored_resumes\sample_a6711d7635_clydebank_finops_l_contract_llm_data_plat_resume.pdf,75,YES,C:\AI-Projects\jobhunt-ai\data\prefills\sample_a6711d7635_prefill.json,,0,2026-12-22T15:10:10+00:00,NO,,,NO,,,
